@@ -1,0 +1,80 @@
+body {
+  background-color: beige;
+  padding: 0;
+  box-shadow: rgba(47, 53, 58, 0.48) 6px 2px 16px 0px,
+    rgba(202, 166, 166, 0.8) -6px -2px 16px 0px;
+}
+
+h1 {
+  text-align: center;
+  text-decoration: underline solid red;
+}
+
+a {
+  color: black;
+  text-decoration: none;
+  font-weight: bold;
+  font-family: Nermala UI Semilight;
+  font-size: large;
+  text-shadow: 6px 6px 6px grey;
+}
+
+a:hover {
+  font-style: italic;
+}
+
+.quote-1 {
+  text-align: center;
+  color: red;
+}
+
+.quote-1:hover {
+  text-decoration: underline dashed darkred;
+  text-align: left;
+  cursor: pointer;
+}
+
+.quote-2 {
+  text-align: center;
+  color: red;
+}
+
+.quote-2:hover {
+  text-align: right;
+  cursor: crosshair;
+  text-decoration: underline dotted darkred;
+}
+
+.quote-3 {
+  text-align: center;
+  color: red;
+}
+
+.quote-3:hover {
+  text-align: justify;
+  cursor: copy;
+  text-decoration: underline darkred;
+}
+
+.quote-4 {
+  text-align: center;
+  color: red;
+}
+.quote-4:hover {
+  text-align: left;
+  cursor: context-menu;
+  text-decoration: underline darkred;
+}
+
+.quote-5 {
+  text-align: center;
+  color: red;
+}
+
+.quote-5:hover {
+  text-align: right;
+}
+
+.center-images {
+  text-align: center;
+}
